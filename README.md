@@ -48,4 +48,3 @@ Install NumPy if needed:
 ```bash
 pip install numpy
 ```
-# Numpy-partly-implementation
